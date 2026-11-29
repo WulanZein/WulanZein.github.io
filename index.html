@@ -279,7 +279,7 @@ html.dark .avatar { border-color: var(--gray-500); }
   gap: .15rem;
   opacity: 0;
   transition: opacity .4s ease;
-  background: linear-gradient(140deg, #1d9bf0 0%, #7c5cff 55%, #ff7ac6 100%);
+  background: linear-gradient(140deg, #9b2343 0%, #6d28d9 55%, #e0667f 100%);
   color: #fff;
   text-align: center;
   padding: .5rem;
@@ -1430,6 +1430,53 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
 .ext-link svg { flex-shrink: 0; }
 .ext-link .ig { width: .85rem; height: .85rem; color: #E1306C; }
 .ext-link .arr { width: .66rem; height: .66rem; opacity: .45; }
+
+/* =========================================================
+   THEME: Wine & Plum (chosen 2026-11-30)
+   ========================================================= */
+:root {
+  --accent: #7b1e33;
+  --btn-bg: linear-gradient(135deg, #8c1d3b 0%, #5b21b6 100%);
+  --btn-fg: #ffffff;
+  --border-dashed: #e6cfd5;
+  --wine: #7b1e33; --cherry: #9b2343; --plum: #6d28d9; --lilac: #c9a3f0; --blush: #f3c6d1;
+}
+html.dark {
+  --ink: #130b10;
+  --bg: #130b10;
+  --surface: #130b10;
+  --surface-2: #1e1219;
+  --border: #3b2530;
+  --border-dashed: #4a2c3a;
+  --border-soft: #24151d;
+  --divider: #3b2530;
+  --accent: #e0667f;
+  --btn-bg: linear-gradient(135deg, #9b2343 0%, #6d28d9 100%);
+  --btn-fg: #ffffff;
+  --header-bg: rgba(19, 11, 16, .82);
+  --dock-bg: rgba(40, 20, 30, .65);
+  --dock-border: rgba(224, 102, 127, .25);
+}
+body { background: var(--bg); }
+.btn { background: var(--btn-bg); color: var(--btn-fg); box-shadow: 0 6px 20px -8px rgba(155, 35, 67, .65); }
+.hero-title span { color: var(--plum); }
+html.dark .hero-title span { color: var(--lilac); }
+html.dark .stat-num { color: var(--blush); }
+.now-building { border-color: var(--plum); }
+.avatar { box-shadow: 0 0 0 2px var(--cherry), 0 0 0 5px rgba(109, 40, 217, .3) !important; }
+.featured-visual { background: linear-gradient(150deg, #1a0b14 0%, #4a1430 45%, #7b1e33 78%, #6d28d9 100%) !important; }
+.g1 { background: linear-gradient(140deg, #2a0f1f, #7b1e33); }
+.g2 { background: linear-gradient(140deg, #1e1033, #6d28d9); }
+.g3 { background: linear-gradient(140deg, #2a0f1f, #9b2343); }
+.g4 { background: linear-gradient(140deg, #1e1033, #8b5cf6); }
+.g5 { background: linear-gradient(140deg, #3b0d24, #be185d); }
+.g6 { background: linear-gradient(140deg, #4c0519, #9f1239); }
+.g7 { background: linear-gradient(140deg, #2e1065, #7c3aed); }
+.g8 { background: linear-gradient(140deg, #3b0764, #a21caf); }
+.cap:nth-child(3n+1) { --cap-a: #9b2343 !important; --cap-b: #6d28d9 !important; }
+.cap:nth-child(3n+2) { --cap-a: #6d28d9 !important; --cap-b: #c026d3 !important; }
+.cap:nth-child(3n)   { --cap-a: #be185d !important; --cap-b: #7c3aed !important; }
+::selection { background: rgba(155, 35, 67, .35); }
 </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='25' font-size='24'>🤝</text></svg>">
 <script>

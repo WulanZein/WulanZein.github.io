@@ -558,6 +558,9 @@ html.dark .pill-lg { color: var(--gray-200); }
 @media (min-width: 640px) { .exp-role { font-size: 1.0625rem; } }
 .exp-org { margin-top: .25rem; font-size: .875rem; font-weight: 500; color: var(--text-mid); }
 .exp-place { margin-top: .125rem; font-size: .875rem; color: var(--text-muted); }
+.exp-industry { margin-top: .3rem; font-size: .75rem; line-height: 1.4; font-weight: 500; color: var(--accent); }
+.exp-industry-lab { font-size: .625rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); margin-right: .35rem; }
+
 
 .exp-points {
   margin: .75rem 0 0;
@@ -759,6 +762,20 @@ html.dark .tech-chip { color: var(--gray-200); background: #1a1a1a; }
   border-radius: 9999px;
   flex-shrink: 0;
 }
+
+
+.tech-logo { width: 1.125rem; height: 1.125rem; border-radius: .25rem; object-fit: contain; flex-shrink: 0; }
+@media (min-width: 640px) { .stats-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+
+.brainos-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .875rem; margin: .875rem 0 0; padding-left: 0; }
+@media (min-width: 640px) { .brainos-cta { padding-left: 9.5rem; } }
+.brainos-cta-sub { font-size: .75rem; color: var(--text-muted); }
+.now-building { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; padding: .4rem .8rem; border-radius: 9999px; border: 1px solid var(--border-dashed); font-size: .8125rem; color: var(--text-mid); text-decoration: none; transition: border-color .2s, transform .2s; }
+.now-building:hover { border-color: var(--accent); transform: translateY(-1px); }
+.now-building strong { color: var(--text); font-weight: 600; }
+.now-building svg { width: .9rem; height: .9rem; flex-shrink: 0; }
+.now-dot { width: .5rem; height: .5rem; border-radius: 9999px; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.2); flex-shrink: 0; }
 
 /* grouped view */
 .tech-groups { display: flex; flex-direction: column; gap: 1.75rem; }

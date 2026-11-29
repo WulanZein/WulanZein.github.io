@@ -566,6 +566,9 @@ html.dark .pill-lg { color: var(--gray-200); }
 @media (min-width: 640px) { .exp-role { font-size: 1.0625rem; } }
 .exp-org { margin-top: .25rem; font-size: .875rem; font-weight: 500; color: var(--text-mid); }
 .exp-place { margin-top: .125rem; font-size: .875rem; color: var(--text-muted); }
+.exp-industry { margin-top: .3rem; font-size: .75rem; line-height: 1.4; font-weight: 500; color: var(--accent); }
+.exp-industry-lab { font-size: .625rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); margin-right: .35rem; }
+
 
 .exp-points {
   margin: .75rem 0 0;
@@ -855,6 +858,20 @@ html.dark .tech-chip { color: var(--gray-200); background: #1a1a1a; }
   border-radius: 9999px;
   flex-shrink: 0;
 }
+
+
+.tech-logo { width: 1.125rem; height: 1.125rem; border-radius: .25rem; object-fit: contain; flex-shrink: 0; }
+@media (min-width: 640px) { .stats-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+
+.brainos-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .875rem; margin: .875rem 0 0; padding-left: 0; }
+@media (min-width: 640px) { .brainos-cta { padding-left: 9.5rem; } }
+.brainos-cta-sub { font-size: .75rem; color: var(--text-muted); }
+.now-building { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1rem; padding: .4rem .8rem; border-radius: 9999px; border: 1px solid var(--border-dashed); font-size: .8125rem; color: var(--text-mid); text-decoration: none; transition: border-color .2s, transform .2s; }
+.now-building:hover { border-color: var(--accent); transform: translateY(-1px); }
+.now-building strong { color: var(--text); font-weight: 600; }
+.now-building svg { width: .9rem; height: .9rem; flex-shrink: 0; }
+.now-dot { width: .5rem; height: .5rem; border-radius: 9999px; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.2); flex-shrink: 0; }
 
 /* grouped view */
 .tech-groups { display: flex; flex-direction: column; gap: 1.75rem; }
@@ -1508,7 +1525,16 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
           <a class="btn-ghost" href="mailto:Wlnwinata.work@gmail.com">
             <span>Get in touch</span>
           </a>
+          <a class="btn-ghost" href="Wulan-Winata-CV.pdf" download="Wulan-Winata-CV.pdf">
+            <span>Download CV</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          </a>
         </div>
+        <a class="now-building" href="#brainos">
+          <span class="now-dot" aria-hidden="true"></span>
+          <span>Currently building <strong>BrainOS</strong>, one memory across your AI tools</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
       </div>
     </div>
   </section>
@@ -1643,6 +1669,39 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
       </a>
     </div>
     <div class="exp-list">
+      <div class="exp-item" id="brainos">
+      <a class="exp-row exp-link" href="experience.html#brainos">
+        <p class="exp-date">Aug 2026 - Present</p>
+        <div>
+          <div class="exp-head">
+            <span class="logo" data-mono="BO" style="--logo-a:#111827;--logo-b:#6366f1" aria-hidden="true"><img src="logo-brainos.png" alt="BrainOS logo" loading="lazy" onerror="this.style.display='none'"></span>
+            <div>
+              <h3 class="exp-role">Strategic Business Development Manager</h3>
+              <p class="exp-org">BrainOS</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> AI &middot; SaaS &middot; Developer Tools (AI Memory)</p>
+              <p class="exp-place">Remote &middot; Current</p>
+            </div>
+          </div>
+          <div class="exp-metrics">
+          <span class="exp-metric"><span class="exp-metric-num">Private beta</span><span class="exp-metric-lab">Stage</span></span>
+          <span class="exp-metric"><span class="exp-metric-num">Users + investors</span><span class="exp-metric-lab">Growth focus</span></span>
+          </div>
+          <ul class="exp-points">
+          <li>Working directly with the founder to build <strong>BrainOS</strong>, an AI memory layer that lets ChatGPT, Claude, Gemini and coding tools share <strong>one memory</strong> of you and your work.</li>
+          <li>Drive <strong>new user acquisition</strong> for the private beta, finding and bringing early users into the product.</li>
+          <li>Approach and engage <strong>investors</strong> to get involved in the product, alongside the founder.</li>
+          </ul>
+        </div>
+        <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+      </a>
+        <div class="brainos-cta">
+          <a class="btn" href="https://app.brainos-hq.com/register?from=beta" target="_blank" rel="noopener noreferrer">
+            <span>Stop repeating yourself to AI</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
+          <p class="brainos-cta-sub">Free early access &middot; ChatGPT, Claude, Gemini</p>
+        </div>
+      </div>
       <div class="exp-item">
       <a class="exp-row exp-link" href="experience.html#womentech">
         <p class="exp-date">Jul 2025 - Mar 2026</p>
@@ -1652,6 +1711,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Membership Growth, Retention &amp; Community Manager</h3>
               <p class="exp-org">WomenTech Network</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Technology &middot; Women in Tech Professional Network</p>
               <p class="exp-place">USA / Global (Remote)</p>
             </div>
           </div>
@@ -1700,6 +1760,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Digital Marketing Specialist</h3>
               <p class="exp-org">DankCity &amp; DimeLabs</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> PR &amp; Media &middot; E-commerce (WooCommerce) &middot; Cannabis Brands &middot; Web3 Full-Stack Agency</p>
               <p class="exp-place">USA (Remote)</p>
             </div>
           </div>
@@ -1710,7 +1771,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
           <ul class="exp-points">
           <li>Generated <strong>10,000+ qualified leads</strong> through targeted digital campaigns, e-commerce funnels and CRM-driven outreach.</li>
           <li>Ran multi-channel campaigns across social, email and content platforms, optimising performance through A/B testing and data analysis.</li>
-          <li>Worked across DimeLabs' network of crypto, NFT and blockchain creators on X, YouTube, TikTok and Instagram.</li>
+          <li>Worked across two PR and media agencies: DankCity, handling publication, promotion and KOL management for cannabis brands, and DimeLabs, handling publication, full-stack branding and media marketing.</li>
           </ul>
         </div>
         <svg class="exp-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
@@ -1739,6 +1800,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Business Development &amp; Strategic Partnerships Manager</h3>
               <p class="exp-org">Digital Online Empire</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Tourism &amp; Hospitality Membership &middot; Web3 / NFT</p>
               <p class="exp-place">Bali, Indonesia</p>
             </div>
           </div>
@@ -1801,6 +1863,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Assistant Marketing Manager &amp; Community Manager, Founding Team</h3>
               <p class="exp-org">Fleamint NFT Marketplace</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Web3 &middot; NFT Marketplace</p>
               <p class="exp-place">Singapore (Remote)</p>
             </div>
           </div>
@@ -1842,6 +1905,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Community Manager</h3>
               <p class="exp-org">Rio Marketing (Rio-De-Fi)</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Web3 Marketing &middot; DeFi &amp; NFT</p>
               <p class="exp-place">Hong Kong (Remote)</p>
             </div>
           </div>
@@ -1879,6 +1943,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
             <div>
               <h3 class="exp-role">Customer Service Representative</h3>
               <p class="exp-org">Bank Capital Indonesia</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Banking &amp; Financial Services</p>
               <p class="exp-place">Jakarta, Indonesia</p>
             </div>
           </div>
@@ -1942,6 +2007,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Jun 2026 - Present</p>
               <p class="card-title">Daydream Community</p>
               <p class="card-role">Social Media Strategist &amp; Appointment Setter</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> E-Learning &amp; Financial Education &middot; High-Ticket Courses &amp; Coaching</p>
             </div>
           </div>
           <p class="card-desc">Instagram strategy and high-ticket appointment setting for Abel Rab&eacute;rin, a certified wealth manager in Geneva. The community is built around professionals and wellness and health practitioners moving their practices online, alongside Abel's financial education programme. Also run the monthly community webinar end to end on Luma, from the event page and invitations through to the live session.</p>
@@ -1977,6 +2043,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Mar 2026 - Jun 2026</p>
               <p class="card-title">Swimwear Agency</p>
               <p class="card-role">SDR &amp; Creator Acquisition Specialist</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Influencer &amp; KOL Management &middot; UGC &middot; Swimwear &amp; Fashion Brands</p>
             </div>
           </div>
           <p class="card-desc">Outbound creator acquisition and the full onboarding lifecycle for an agency by @SnejanaJens &amp; @Artvor. Approached 1,000+ creators and signed more than half of them in under three months, then negotiated every rate.</p>
@@ -2017,6 +2084,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Dec 2025 - Present</p>
               <p class="card-title">Dream Sales Jobs</p>
               <p class="card-role">Talent Acquisition Specialist</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Sales Recruitment &middot; Timeshare &amp; Vacation Club (Hospitality)</p>
             </div>
           </div>
           <p class="card-desc">AI-assisted sales recruitment for global Timeshare and Vacation Club clients. Sourced, screened and brought 10+ qualified candidates through to the hiring manager for roles based in Bali.</p>
@@ -2046,6 +2114,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Jan 2024 - Present</p>
               <p class="card-title">Bali Invest Real Estate</p>
               <p class="card-role">Partnership &amp; KOL Manager</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Luxury Real Estate</p>
             </div>
           </div>
           <p class="card-desc">Influencer and content partnerships for a luxury real estate brand, structured as barter collaborations. Led the Beyond Bali YouTube villa tour series end to end, from location sourcing to publication.</p>
@@ -2086,6 +2155,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Mar 2025 - Jul 2025</p>
               <p class="card-title">Zeros GmbH</p>
               <p class="card-role">Social Media Manager</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> AI Virtual Influencers &middot; Synthetic Media</p>
             </div>
           </div>
           <p class="card-desc">Ran 10+ Instagram and TikTok accounts at once, managing content and account health, including VPN-based regional access and recovering accounts from shadowbans.</p>
@@ -2118,6 +2188,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Oct 2024 - Jan 2025</p>
               <p class="card-title">Besa Management Agency</p>
               <p class="card-role">Sales Customer Relationship Officer</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Creator Management Agency</p>
             </div>
           </div>
           <p class="card-desc">Primary contact for subscribers on behalf of a digital talent agency in London, managing accounts, answering enquiries and driving long-term retention. Coordinated client communications across a fully remote team.</p>
@@ -2149,6 +2220,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Feb 2025 - Jun 2025</p>
               <p class="card-title">Market Makers Enterprises</p>
               <p class="card-role">Model Manager</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> Modelling &amp; Talent Management</p>
             </div>
           </div>
           <p class="card-desc">Managed talent relationships for the agency: model schedules, bookings and day-to-day communications, and supported brand partnerships so representation matched what each client and campaign needed.</p>
@@ -2180,6 +2252,7 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
               <p class="card-date">Jan 2023 - Jul 2023</p>
               <p class="card-title">Vitality Development</p>
               <p class="card-role">Executive Assistant to CEO &amp; Affiliate Manager</p>
+              <p class="exp-industry"><span class="exp-industry-lab">Industry</span> iGaming &amp; Crypto</p>
             </div>
           </div>
           <p class="card-desc">Ran affiliate programmes end to end for Tier 1 crypto iGaming projects, negotiating CPA, CPC and hybrid deals and handling affiliate relationships daily over Skype and Telegram.</p>
@@ -2218,53 +2291,69 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
       </a>
     </div>
     <p class="prose" style="margin:-.5rem 0 1.25rem">
-      Forty-two tools across AI &amp; automation, CRM &amp; outreach, project management, marketing &amp; design, and
-      community &amp; Web3. <a class="inline-link" href="tools.html">View all</a> for the full breakdown by discipline.
+      Fifty-eight tools across AI &amp; automation, CRM &amp; outreach, project management, marketing &amp; design,
+      data &amp; reporting, and community &amp; Web3. <a class="inline-link" href="tools.html">View all</a> for the full breakdown by discipline.
     </p>
 
     <div class="tech-wrap">
       <div class="tech-lane">
         <div class="tech-track all">
-          <span class="tech-chip"><span class="tech-dot" style="background:#d97757"></span>Claude</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#10a37f"></span>ChatGPT</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0084ff"></span>ManyChat</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#7c3aed"></span>Success.ai</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#4f46e5"></span>Instantly</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#f97316"></span>Clay.com</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ff7a59"></span>HubSpot</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#2563eb"></span>Apollo</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#7c5cff"></span>Customer.io</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0b996e"></span>Brevo</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#1f8dff"></span>Omnisend</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ff3d71"></span>inFloww</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#64748b"></span>Tally</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#25d366"></span>WhatsApp Business</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0a66c2"></span>LinkedIn Recruiter</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ff3d57"></span>Monday.com</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#f06a6a"></span>Asana</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0052cc"></span>Jira</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#94a3b8"></span>Notion</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#7b68ee"></span>ClickUp</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0079bf"></span>Trello</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#611f69"></span>Slack</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ffd02f"></span>Miro</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#8b5cf6"></span>Whimsical</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#006bff"></span>Calendly</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#f7b500"></span>Luma</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#06b6d4"></span>Zaflow.io</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ea4335"></span>Google Workspace</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#d83b01"></span>Microsoft 365</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#0866ff"></span>Meta Ads</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#00c4cc"></span>Canva</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#5b53ff"></span>Frame.io</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#22d3ee"></span>CapCut</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#ff0000"></span>YouTube Studio</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#31a8ff"></span>Adobe Photoshop</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#21759b"></span>WordPress</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#96588a"></span>WooCommerce</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#5865f2"></span>Discord</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-brainos.png" alt="" width="18" height="18" loading="lazy">BrainOS</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-claude.png" alt="" width="18" height="18" loading="lazy">Claude</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-chatgpt.png" alt="" width="18" height="18" loading="lazy">ChatGPT</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-n8n.png" alt="" width="18" height="18" loading="lazy">n8n</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-manychat.png" alt="" width="18" height="18" loading="lazy">ManyChat</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-instantly.png" alt="" width="18" height="18" loading="lazy">Instantly</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-fathom.png" alt="" width="18" height="18" loading="lazy">Fathom</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-zaflow.png" alt="" width="18" height="18" loading="lazy">Zaflow.io</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-salesforce.png" alt="" width="18" height="18" loading="lazy">Salesforce</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-hubspot.png" alt="" width="18" height="18" loading="lazy">HubSpot</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-clay.png" alt="" width="18" height="18" loading="lazy">Clay.com</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-apollo.png" alt="" width="18" height="18" loading="lazy">Apollo</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-successai.png" alt="" width="18" height="18" loading="lazy">Success.ai</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-customerio.png" alt="" width="18" height="18" loading="lazy">Customer.io</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-brevo.png" alt="" width="18" height="18" loading="lazy">Brevo</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-omnisend.png" alt="" width="18" height="18" loading="lazy">Omnisend</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-infloww.png" alt="" width="18" height="18" loading="lazy">inFloww</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-tally.png" alt="" width="18" height="18" loading="lazy">Tally</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-whatsapp.png" alt="" width="18" height="18" loading="lazy">WhatsApp Business</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-linkedin.png" alt="" width="18" height="18" loading="lazy">LinkedIn Recruiter</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-livechat.png" alt="" width="18" height="18" loading="lazy">LiveChat</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-fastmail.png" alt="" width="18" height="18" loading="lazy">Fastmail</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-mochi.png" alt="" width="18" height="18" loading="lazy">Mochi</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-scaleflow.png" alt="" width="18" height="18" loading="lazy">ScaleFlow</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-monday.png" alt="" width="18" height="18" loading="lazy">Monday.com</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-asana.png" alt="" width="18" height="18" loading="lazy">Asana</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-jira.png" alt="" width="18" height="18" loading="lazy">Jira</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-notion.png" alt="" width="18" height="18" loading="lazy">Notion</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-clickup.png" alt="" width="18" height="18" loading="lazy">ClickUp</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-trello.png" alt="" width="18" height="18" loading="lazy">Trello</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-slack.png" alt="" width="18" height="18" loading="lazy">Slack</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-miro.png" alt="" width="18" height="18" loading="lazy">Miro</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-whimsical.png" alt="" width="18" height="18" loading="lazy">Whimsical</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-calendly.png" alt="" width="18" height="18" loading="lazy">Calendly</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-luma.png" alt="" width="18" height="18" loading="lazy">Luma</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-googleworkspace.png" alt="" width="18" height="18" loading="lazy">Google Workspace</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-microsoft365.png" alt="" width="18" height="18" loading="lazy">Microsoft 365</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-teams.png" alt="" width="18" height="18" loading="lazy">Microsoft Teams</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-googleads.png" alt="" width="18" height="18" loading="lazy">Google Ads</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-linkedin.png" alt="" width="18" height="18" loading="lazy">LinkedIn Ads</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-meta.png" alt="" width="18" height="18" loading="lazy">Meta Ads Manager</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-canva.png" alt="" width="18" height="18" loading="lazy">Canva</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-frameio.png" alt="" width="18" height="18" loading="lazy">Frame.io</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-capcut.png" alt="" width="18" height="18" loading="lazy">CapCut</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-opusclip.png" alt="" width="18" height="18" loading="lazy">OpusClip</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-youtube.png" alt="" width="18" height="18" loading="lazy">YouTube Studio</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-photoshop.png" alt="" width="18" height="18" loading="lazy">Adobe Photoshop</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-illustrator.png" alt="" width="18" height="18" loading="lazy">Adobe Illustrator</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-wordpress.png" alt="" width="18" height="18" loading="lazy">WordPress</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-woocommerce.png" alt="" width="18" height="18" loading="lazy">WooCommerce</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-powerbi.png" alt="" width="18" height="18" loading="lazy">Power BI</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-excel.png" alt="" width="18" height="18" loading="lazy">Excel</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-googlesheets.png" alt="" width="18" height="18" loading="lazy">Google Sheets</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-discord.png" alt="" width="18" height="18" loading="lazy">Discord</span>
           <span class="tech-chip"><span class="tech-dot" style="background:#10b981"></span>Bot Automation</span>
-          <span class="tech-chip"><span class="tech-dot" style="background:#26a5e4"></span>Telegram</span>
+          <span class="tech-chip"><img class="tech-logo" src="tool-telegram.png" alt="" width="18" height="18" loading="lazy">Telegram</span>
           <span class="tech-chip"><span class="tech-dot" style="background:#f7931a"></span>DeFi Platforms</span>
           <span class="tech-chip"><span class="tech-dot" style="background:#059669"></span>KYC/AML Tools</span>
         </div>
@@ -2491,6 +2580,18 @@ html.dark .avatar { box-shadow: 0 0 0 1px rgba(244,63,94,.2), 0 14px 34px -16px 
         </p>
       </div>
       <div class="contact-cards">
+        <a class="contact-card" href="Wulan-Winata-CV.pdf" download="Wulan-Winata-CV.pdf">
+          <div class="contact-left">
+            <div class="contact-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            </div>
+            <div style="min-width:0">
+              <span class="contact-k">CV</span>
+              <p class="contact-v">Download my CV (PDF)</p>
+            </div>
+          </div>
+          <svg class="contact-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
         <a class="contact-card" href="mailto:Wlnwinata.work@gmail.com">
           <div class="contact-left">
             <div class="contact-ico">
